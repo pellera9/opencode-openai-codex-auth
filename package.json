@@ -44,15 +44,15 @@
     "node": ">=20.0.0"
   },
   "peerDependencies": {
-    "@opencode-ai/plugin": "^0.13.7"
+    "@opencode-ai/plugin": "^1.15.13"
   },
   "devDependencies": {
-    "@opencode-ai/plugin": "^0.13.7",
-    "@opencode-ai/sdk": "^0.13.9",
+    "@opencode-ai/plugin": "^1.15.13",
+    "@opencode-ai/sdk": "^1.15.13",
     "@types/node": "^24.6.2",
-    "@vitest/ui": "^3.2.4",
+    "@vitest/ui": "^4.1.8",
     "typescript": "^5.9.3",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.8"
   },
   "dependencies": {
     "@openauthjs/openauth": "^0.4.3"
